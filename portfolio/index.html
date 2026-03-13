@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Атаян Арина | Портфолио</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Атаян Арина</h1>
+        <h2>Начинающий разработчик</h2>
+        <p>LeetCode · GitHub · Pet-проекты</p>
+
+        <button onclick="scrollToSection('about')">
+            Посмотреть портфолио
+        </button>
+    </div>
+</header>
+
+<section id="about" class="section">
+    <h2>Обо мне</h2>
+    <p>
+        Я начинающий разработчик. Изучаю программирование, решаю задачи на LeetCode,
+        делаю собственные проекты и постепенно собираю портфолио.
+    </p>
+</section>
+
+<section id="leetcode" class="section dark">
+    <h2>LeetCode</h2>
+
+    <div class="card lc-card">
+        <p><strong>Профиль:</strong>
+            <a href="https://leetcode.com/u/Ari_21/" target="_blank">
+                Ari_21
+            </a>
+        </p>
+
+        <div class="lc-stats">
+            <div>Всего решено: <span id="lc-total">—</span></div>
+            <div>Лёгкие: <span id="lc-easy">—</span></div>
+            <div>Средние: <span id="lc-medium">—</span></div>
+            <div>Сложные: <span id="lc-hard">—</span></div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Проекты</h2>
+
+    <div class="projects-grid">
+        <a class="project-card" href="https://ari2311-create.github.io/emoji-from-photo/" target="_blank">
+            <h3>Emoji from Photo</h3>
+            <p>Генерация эмодзи по фото</p>
+        </a>
+
+        <a class="project-card" href="https://ari411.github.io/kmv.pyatigorsktour/" target="_blank">
+            <h3>Pyatigorsk Tour</h3>
+            <p>Сайт о туризме</p>
+        </a>
+    </div>
+
+    <p class="hint">
+        GitHub:
+        <a href="https://github.com/Ari2311-create" target="_blank">
+            github.com/Ari2311-create
+        </a>
+    </p>
+</section>
+
+<section id="contacts" class="section dark">
+    <h2>Контакты</h2>
+
+    <div class="contacts">
+        <a href="mailto:arinatayan@mail.ru">📧 arinatayan@mail.ru</a>
+        <a href="tel:+79283571190">📞 8-928-357-11-90</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Атаян Арина</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

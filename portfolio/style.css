@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0e0e14;
+    color: #ffffff;
+}
+
+.hero {
+    height: 100vh;
+    /* Яркий переливающийся фон */
+    background: linear-gradient(-45deg, #1e3cff, #6a5cff, #ff3bff, #3bf6ff);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.hero h2 {
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.hero p {
+    margin: 20px 0 40px;
+    opacity: 0.9;
+}
+
+.hero button {
+    padding: 20px 48px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 40px;
+    background: #ffffff;
+    color: #3b3bff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.08);
+}
+
+.section {
+    padding: 80px 15%;
+}
+
+.section.dark {
+    background: #151522;
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1f1f33;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: linear-gradient(135deg, #6a5cff, #3b82f6);
+    padding: 30px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacts a,
+.hint a,
+.card a {
+    color: #8f7cff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.6;
+}
+.lc-stats {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.lc-stats div {
+    background: #26263d;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 500;
+}
